@@ -27,6 +27,7 @@ services:
       - db
     volumes:
       - static:/backend_static
+
   # Имя третьего контейнера. Это контейнер с фронтендом
   frontend:
     env_file: .env
