@@ -4,9 +4,9 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 SECRET_KEY = os.environ['SECRET_KEY']
-DEBUG = False
+DEBUG = os.environ['DEBUG'].lower == 'true'
 
-ALLOWED_HOSTS = ['localhost', '127.0.0.1', '89.169.157.28', 'https://my-taski.hopto.org ']
+ALLOWED_HOSTS = os.environ['ALLOWED_HOSTS'].split(',')
 
 INSTALLED_APPS = [
     'api.apps.ApiConfig',
