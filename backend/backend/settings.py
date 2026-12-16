@@ -8,8 +8,6 @@ DEBUG = os.environ['DEBUG'].lower == 'true'
 
 ALLOWED_HOSTS = os.environ['ALLOWED_HOSTS'].split(',')
 
-CSRF_TRUSTED_ORIGINS = ['https://my-taski.hopto.org']
-
 INSTALLED_APPS = [
     'api.apps.ApiConfig',
     'django.contrib.admin',
